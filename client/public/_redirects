@@ -1,0 +1,4 @@
+# Replace YOUR-BACKEND-HOST with the Render service hostname after deploying the backend.
+# Keep this as an origin only: for example https://pareektech-api.onrender.com
+/api/* https://YOUR-BACKEND-HOST/api/:splat 200!
+/* /index.html 200
