@@ -2,6 +2,7 @@ services:
   - type: web
     name: pareektech-api
     runtime: node
+    plan: free
     buildCommand: pnpm install --frozen-lockfile && pnpm build
     startCommand: pnpm start
     healthCheckPath: /api/health
