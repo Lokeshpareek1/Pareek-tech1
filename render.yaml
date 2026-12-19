@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     buildCommand: pnpm install --frozen-lockfile && pnpm build
-    startCommand: pnpm start
+    startCommand: "pnpm db:migrate && pnpm start"
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
