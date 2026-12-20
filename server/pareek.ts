@@ -200,8 +200,8 @@ async function createAiReply(messages: Array<{ role: "user" | "assistant"; conte
     : `${base}/v1/chat/completions`;
   const body: Record<string, unknown> = {
     messages: [{ role: "system", content: systemMessage }, ...messages.slice(-10)],
-    max_tokens: 1_500,
-    temperature: 0.55,
+   max_completion_tokens: 2_500,
+reasoning_effort: "low",
   };
   if (model) body.model = model;
   const response = await fetch(endpoint, {
